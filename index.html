@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bengaluru Landmarks Explorer</title>
+
+    <!-- Leaflet map stylesheet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <!-- Custom stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Bengaluru Landmarks Explorer</h1>
+        <p>Discover famous places in the Garden City of India.</p>
+    </header>
+
+    <main>
+
+        <!-- Category filter -->
+        <section class="controls">
+            <label for="category">Select Category:</label>
+
+            <select id="category">
+                <option value="all">All Landmarks</option>
+                <option value="park">Parks</option>
+                <option value="museum">Museums</option>
+                <option value="temple">Temples</option>
+                <option value="historical">Historical Places</option>
+            </select>
+        </section>
+
+        <!-- Interactive map container -->
+        <div id="map"></div>
+
+        <!-- Map colour legend -->
+        <section class="legend">
+            <h2>Map Legend</h2>
+
+            <div class="legend-items">
+                <div class="legend-item">
+                    <span class="legend-dot park"></span>
+                    Parks
+                </div>
+
+                <div class="legend-item">
+                    <span class="legend-dot museum"></span>
+                    Museums
+                </div>
+
+                <div class="legend-item">
+                    <span class="legend-dot temple"></span>
+                    Temples
+                </div>
+
+                <div class="legend-item">
+                    <span class="legend-dot historical"></span>
+                    Historical Places
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Bengaluru Landmarks Explorer | GIS Mapping Project</p>
+    </footer>
+
+    <!-- Leaflet JavaScript library -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

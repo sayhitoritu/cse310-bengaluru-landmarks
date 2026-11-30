@@ -1,0 +1,160 @@
+/* General website styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f3;
+    color: #263238;
+}
+
+/* Website header */
+header {
+    background-color: #14532d;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin: 10px 0 0;
+    font-size: 16px;
+}
+
+/* Main content area */
+main {
+    max-width: 1400px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Category filter section */
+.controls {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.controls label {
+    font-weight: bold;
+}
+
+/* Category dropdown */
+select {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 1px solid #9ca3af;
+    border-radius: 6px;
+    background-color: white;
+    cursor: pointer;
+}
+
+/* Interactive map */
+#map {
+    height: 600px;
+    width: 100%;
+    border: 2px solid #d1d5db;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Website footer */
+footer {
+    background-color: #14532d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Responsive design for mobile devices */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    #map {
+        height: 450px;
+    }
+
+    select {
+        width: 100%;
+    }
+}
+
+/* Map legend container */
+.legend {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    border: 1px solid #dddddd;
+    color: #333333;
+}
+
+/* Legend heading */
+.legend h2 {
+    margin-top: 0;
+    font-size: 20px;
+    color: #14532d;
+}
+
+/* Arrange legend items */
+.legend-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+/* Individual legend item */
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: bold;
+}
+
+/* Circular colour indicator */
+.legend-dot {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* Landmark category colours */
+.legend-dot.park {
+    background-color: #16a34a;
+}
+
+.legend-dot.museum {
+    background-color: #2563eb;
+}
+
+.legend-dot.temple {
+    background-color: #ea580c;
+}
+
+.legend-dot.historical {
+    background-color: #9333ea;
+}
